@@ -1,7 +1,7 @@
 ### Unofficial Android 12
 |Updated|Image|Maintainer|Links|Security|
 |:-:|:-:|:-:|:-:|:-:|
-|22 Sep|Lineage 19.1 BETA|SirRGB|[Download](https://forum.xda-developers.com/t/rom-12-1-lineageos-19-1-beta-for-griffin-unofficial-21sep.4496379/)|Oct 2022|
+|22 Sep|Lineage 19.1 BETA|SirRGB|[Download](https://forum.xda-developers.com/t/rom-12-1-lineageos-19-1-beta-for-griffin-unofficial-21sep.4496379)|Oct 2022|
 
 ### Official Android 11
 |Updated|Image|Maintainer|Links|Security|
@@ -12,17 +12,17 @@
 ### Unofficial Android 11
 |Updated|Image|Maintainer|Links|Security|
 |:-:|:-:|:-:|:-:|:-:|
-|20 Nov|crDroid 7.24|SirRGB|[Download](https://forum.xda-developers.com/t/rom-11-crdroid-7-24-vanilla-gapps-for-griffin-unofficial-20nov.4296739/)|Nov 2022|
-|24 Feb|AICP 16.1|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/AICP/)|Feb 2022|
+|20 Nov|crDroid 7.24|SirRGB|[Download](https://forum.xda-developers.com/t/rom-11-crdroid-7-24-vanilla-gapps-for-griffin-unofficial-20nov.4296739)|Nov 2022|
+|24 Feb|AICP 16.1|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/AICP)|Feb 2022|
 |10 Sep|Havoc OS 4.19|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/Havoc_OS)|Jul 2022|
-|05 Jan|Project Kasumi 1.0 RC EOL|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/Project_Kasumi/)|Dec 2021|
-|09 Dec 2021|DotOS 5.2.1 EOL|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/Dot_OS/)|Nov 2021|
-|25 Nov 2021|Project Sakura 5.2 EOL|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/Project_Sakura/)|Nov 2021|
+|05 Jan|Project Kasumi 1.0 RC EOL|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/Project_Kasumi)|Dec 2021|
+|09 Dec 2021|DotOS 5.2.1 EOL|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/Dot_OS)|Nov 2021|
+|25 Nov 2021|Project Sakura 5.2 EOL|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/Project_Sakura)|Nov 2021|
 |23 Sep 2021|Stellar OS Weeb Edition 1.1 Beru EOL|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/Stellar_Weeb/)|Sep 2021|
-|21 Sep 2021|Stellar OS S1.1 Bellatrix EOL|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/Stellar_OS/)|Sep 2021|
-|02 Nov 2021|Project Xtended XR vX.r EOL|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/Project_Xtended/)|Nov 2021|
-|09 Oct 2021|Derpfest 11 EOL|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/AOSP_Extended/)|Oct 2021|
-|02 Oct 2021|AOSP Extended 8.6 EOL|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/AOSP_Extended/)|Sep 2021|
+|21 Sep 2021|Stellar OS S1.1 Bellatrix EOL|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/Stellar_OS)|Sep 2021|
+|01 Nov 2021|Project Xtended XR vX.r EOL|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/Project_Xtended)|Oct 2021|
+|09 Oct 2021|Derpfest 11 EOL|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/AOSP_Extended)|Oct 2021|
+|02 Oct 2021|AOSP Extended 8.6 EOL|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/AOSP_Extended)|Sep 2021|
 |05 July 2021|Halogen OS 11 EOL|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/Halogen_OS)|June 2021|
 
 ### Official Android 10
@@ -32,7 +32,7 @@
 |19 Oct|Mokee 100.1|-|[Download](https://download.mokeedev.com/griffin.html)|Aug 2022|
 |15 Apr|Lineage OS 17.1 Micro G|-|[Download](https://download.lineage.microg.org/griffin)|Apr 2022|
 
-### Offical & Unofficial Recovery
+### Custom Recoveries
 |Updated|Image|Maintainer|Links|
 |:-:|:-:|:-:|:-:|
 |23 Nov|Unoffical TWRP 3.7.0|Batuhantrkgl|[Download](https://sourceforge.net/projects/batuhan-s-builds/files/TWRP/Griffin/TWRP-3.7.0-griffin.img/download)|
