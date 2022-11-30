@@ -16,6 +16,10 @@
 |20 Nov 2021|crDroid 7.24|SirRGB|[Download](https://forum.xda-developers.com/t/rom-11-crdroid-7-24-vanilla-gapps-for-griffin-unofficial-20nov.4296739/)|Nov 2021|
 |26 Dec 2021|AOSP Extended 8.6 EOL|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/AOSP_Extended/)|Dec 2021|
 |09 Oct 2021|Derpfest 11 EOL|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/AOSP_Extended/)|Oct 2021|
+|21 Dec 2021|DotOS-V5.2.1 EOL|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/Dot_OS/)|Dec 2021|
+|05 July 2021|Halogen OS 11 EOL|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/Halogen_OS/)|July 2021|
+|10 Sep|Havoc OS 4.19|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/Havoc_OS/Havoc-OS-v4.19-20220909-griffin-Unofficial.zip/download)|Sep 2022|
+
 
 ### Official Android 10
 |Updated|Image|Maintainer|Links|Security|
