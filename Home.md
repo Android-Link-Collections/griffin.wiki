@@ -21,7 +21,7 @@
 |23 Sep 2021|Stellar OS Weeb Edition 1.1 Beru EOL|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/Stellar_Weeb/)|Sep 2021|
 |21 Sep 2021|Stellar OS S1.1 Bellatrix EOL|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/Stellar_OS)|Sep 2021|
 |01 Nov 2021|Project Xtended XR vX.r EOL|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/Project_Xtended)|Oct 2021|
-|09 Oct 2021|Derpfest 11 EOL|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/AOSP_Extended)|Oct 2021|
+|09 Oct 2021|Derpfest 11 EOL|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/AOSP_Extended)|Sep 2021|
 |02 Oct 2021|AOSP Extended 8.6 EOL|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/AOSP_Extended)|Sep 2021|
 |05 July 2021|Halogen OS 11 EOL|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/Halogen_OS)|June 2021|
 
