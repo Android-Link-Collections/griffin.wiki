@@ -19,7 +19,11 @@
 |21 Dec 2021|DotOS-V5.2.1 EOL|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/Dot_OS/)|Dec 2021|
 |05 July 2021|Halogen OS 11 EOL|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/Halogen_OS/)|July 2021|
 |10 Sep|Havoc OS 4.19|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/Havoc_OS/Havoc-OS-v4.19-20220909-griffin-Unofficial.zip/download)|Sep 2022|
-
+|05 Jan 2022|Project Kasumi 1.0 Release Preview EOL|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/Project_Kasumi/)|Jan 2022|
+|11 Nov 2021|Project Sakura 5.2 EOL|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/Project_Sakura/)|Nov 2021|
+|02 Nov 2021|Project Xtended XR vX.r EOL|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/Project_Xtended/)|Nov 2021|
+|09 Sep 2021|Stellar OS S1.1 Bellatrix EOL|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/Stellar_OS/)|Sep 2021|
+|09 Sep 2021|Stellar OS Weeb Edition 1.1 Beru EOL|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/Stellar_Weeb/)|Sep 2021|
 
 ### Official Android 10
 |Updated|Image|Maintainer|Links|Security|
