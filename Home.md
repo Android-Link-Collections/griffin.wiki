@@ -2,7 +2,7 @@
 
 |Updated|Image|Maintainer|Links|Security|
 |:-:|:-:|:-:|:-:|:-:|
-|15 Nov|Lineage OS 18.1|Nolen|[Download](https://updater.oddsolutions.us/yellowstone#/devices/griffin/builds)|Nov 2022|
+|11 Nov|Lineage OS 18.1|Nolen|[Download](https://updater.oddsolutions.us/yellowstone#/devices/griffin/builds)|Nov 2022|
 
 ### Official Android 10
 |Updated|Image|Maintainer|Links|Security|
