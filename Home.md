@@ -18,7 +18,7 @@
 |05 Jan|Project Kasumi 1.0 RC EOL|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/Project_Kasumi/)|Dec 2021|
 |09 Dec 2021|DotOS 5.2.1 EOL|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/Dot_OS/)|Nov 2021|
 |25 Nov 2021|Project Sakura 5.2 EOL|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/Project_Sakura/)|Nov 2021|
-|09 Sep 2021|Stellar OS S1.1 Bellatrix EOL|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/Stellar_OS/)|Sep 2021|
+|21 Sep 2021|Stellar OS S1.1 Bellatrix EOL|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/Stellar_OS/)|Sep 2021|
 |09 Sep 2021|Stellar OS Weeb Edition 1.1 Beru EOL|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/Stellar_Weeb/)|Sep 2021|
 |02 Nov 2021|Project Xtended XR vX.r EOL|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/Project_Xtended/)|Nov 2021|
 |09 Oct 2021|Derpfest 11 EOL|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/AOSP_Extended/)|Oct 2021|
