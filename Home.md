@@ -15,7 +15,7 @@
 |20 Nov|crDroid 7.24|SirRGB|[Download](https://forum.xda-developers.com/t/rom-11-crdroid-7-24-vanilla-gapps-for-griffin-unofficial-20nov.4296739/)|Nov 2022|
 |24 Feb|AICP 16.1|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/AICP/)|Feb 2022|
 |10 Sep|Havoc OS 4.19|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/Havoc_OS)|Jul 2022|
-|05 Jan|Project Kasumi 1.0 Release Preview EOL|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/Project_Kasumi/)|Jan 2022|
+|05 Jan|Project Kasumi 1.0 RC EOL|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/Project_Kasumi/)|Dec 2021|
 |26 Dec 2021|AOSP Extended 8.6 EOL|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/AOSP_Extended/)|Dec 2021|
 |21 Dec 2021|DotOS-V5.2.1 EOL|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/Dot_OS/)|Dec 2021|
 |11 Nov 2021|Project Sakura 5.2 EOL|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/Project_Sakura/)|Nov 2021|
