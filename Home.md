@@ -1,7 +1,7 @@
 ### Unofficial Android 12
 |Updated|Image|Maintainer|Links|Security|
 |:-:|:-:|:-:|:-:|:-:|
-|22 Sep|Lineage-19.1 BETA|SirRGB|[Download](https://forum.xda-developers.com/t/rom-12-1-lineageos-19-1-beta-for-griffin-unofficial-21sep.4496379/)|Oct 2022|
+|22 Sep|Lineage 19.1 BETA|SirRGB|[Download](https://forum.xda-developers.com/t/rom-12-1-lineageos-19-1-beta-for-griffin-unofficial-21sep.4496379/)|Oct 2022|
 
 ### Official Android 11
 |Updated|Image|Maintainer|Links|Security|
