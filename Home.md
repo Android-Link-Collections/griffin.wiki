@@ -16,7 +16,7 @@
 |24 Feb|AICP 16.1|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/AICP/)|Feb 2022|
 |10 Sep|Havoc OS 4.19|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/Havoc_OS)|Jul 2022|
 |05 Jan|Project Kasumi 1.0 RC EOL|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/Project_Kasumi/)|Dec 2021|
-|21 Dec 2021|DotOS-V5.2.1 EOL|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/Dot_OS/)|Dec 2021|
+|09 Dec 2021|DotOS 5.2.1 EOL|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/Dot_OS/)|Dec 2021|
 |11 Nov 2021|Project Sakura 5.2 EOL|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/Project_Sakura/)|Nov 2021|
 |09 Sep 2021|Stellar OS S1.1 Bellatrix EOL|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/Stellar_OS/)|Sep 2021|
 |09 Sep 2021|Stellar OS Weeb Edition 1.1 Beru EOL|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/Stellar_Weeb/)|Sep 2021|
