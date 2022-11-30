@@ -23,7 +23,7 @@
 |09 Sep 2021|Stellar OS Weeb Edition 1.1 Beru EOL|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/Stellar_Weeb/)|Sep 2021|
 |02 Nov 2021|Project Xtended XR vX.r EOL|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/Project_Xtended/)|Nov 2021|
 |09 Oct 2021|Derpfest 11 EOL|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/AOSP_Extended/)|Oct 2021|
-|05 July 2021|Halogen OS 11 EOL|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/Halogen_OS/)|July 2021|
+|05 July 2021|Halogen OS 11 EOL|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/Halogen_OS)|June 2021|
 
 ### Official Android 10
 |Updated|Image|Maintainer|Links|Security|
