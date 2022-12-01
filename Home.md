@@ -40,12 +40,12 @@
 |22 Sep|CarbonROM 8.0|SirRGB|[Download](https://forum.xda-developers.com/t/rom-10-carbonrom-cr-8-0-for-griffin-unofficial-22sep.4494177/)|Sep 2022|
 |11 Nov|ResurrectionRemix Revived 8.7.14|SirRGB|[Download](https://sourceforge.net/projects/sirrgb-roms/files/Griffin/Resurrection_Remix/RROS-Q-8.7.14-20220911-griffin-Unofficial.zip/download)|Sep 2022|
 |03 Aug|Sakura Revived 2.Q|Batuhantrkgl|[Download](https://sourceforge.net/projects/batuhan-s-builds/files/ProjectSakura/ProjectSakura-VANILLA-2.Q-20220903-1527-griffin-UNOFFICIAL.zip/download)|July 2022|
-|15 Oct 2017|CrDroid 6.12 EOL|transi1|[Download](https://forum.xda-developers.com/t/rom-10-x-griffin-crdroid-4-5-and-6-unofficial-8-x-9-x-and-10-x.3689230/)|-|
+|15 Oct 2017|crDroid 6.12 EOL|transi1|[Download](https://forum.xda-developers.com/t/rom-10-x-griffin-crdroid-4-5-and-6-unofficial-8-x-9-x-and-10-x.3689230/)|-|
 
 ### Official Android 9
 |Updated|Image|Maintainer|Links|Security|
 |:-:|:-:|:-:|:-:|:-:|
-|21 Dec 2018|OmniROM-9 EOL|vache|[Download](https://forum.xda-developers.com/t/rom-9-0-mods-official-omnirom.3881462/)|-|
+|21 Dec 2018|OmniROM 9 EOL|vache|[Download](https://forum.xda-developers.com/t/rom-9-0-mods-official-omnirom.3881462/)|-|
 
 ### Official Android 8.1
 |Updated|Image|Maintainer|Links|Security|
