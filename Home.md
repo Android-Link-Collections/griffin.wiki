@@ -41,6 +41,26 @@
 |03 Aug|Sakura Revived 2.Q|Batuhantrkgl|[Download](https://sourceforge.net/projects/batuhan-s-builds/files/ProjectSakura/ProjectSakura-VANILLA-2.Q-20220903-1527-griffin-UNOFFICIAL.zip/download)|July 2022|
 |15 Oct 2017|CrDroid 6.12 EOL|transi1|[Download](https://forum.xda-developers.com/t/rom-10-x-griffin-crdroid-4-5-and-6-unofficial-8-x-9-x-and-10-x.3689230/)|-|
 
+### Official Android 9
+|Updated|Image|Maintainer|Links|Security|
+|:-:|:-:|:-:|:-:|:-:|
+|21 Dec 2018|OmniROM-9 EOL|vache|[Download](https://forum.xda-developers.com/t/rom-9-0-mods-official-omnirom.3881462/)|-|
+
+### Official Android 8.1
+|Updated|Image|Maintainer|Links|Security|
+|:-:|:-:|:-:|:-:|:-:|
+|03 Feb 2017|AOSKP Alpha EOL|Shreps|[Download](https://forum.xda-developers.com/t/rom-official-7-1-2-griffin-aokp-rom-moto-z-oms-substratum.3550077/)|-|
+
+### Linux
+|Updated|Image|Maintainer|Links|Security|
+|:-:|:-:|:-:|:-:|:-:|
+|03 Feb 2017|Ubports|erfanoabdi|[Instructions](https://t.me/motozz/39148)|-|
+
+### Audio
+|Updated|Image|Maintainer|Links|
+|:-:|:-:|:-:|:-:|
+|-|Audio|-|[Download](https://t.me/motozz/43771)|
+
 ### Custom Recoveries
 |Updated|Image|Maintainer|Links|
 |:-:|:-:|:-:|:-:|
